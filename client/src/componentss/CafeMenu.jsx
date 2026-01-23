@@ -1,3 +1,4 @@
+import '../../src/assets/style.css'
 export const CafeMenu=()=>{
     return(<div>
         
